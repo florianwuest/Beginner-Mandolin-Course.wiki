@@ -15,7 +15,7 @@ Who this course is for:
 
     For anyone saying “I have no rhythm or talent” - “You can learn to do anything if you put your mind to it” - that is what my momma used to say and it still holds true today for everybody.
 
-    For anyone looking to meet new people. [Playing the mandolin](www.udemy.com/course/beginner-mandolin-course-mandolin-mastery-from-the-beginning/) is a great way to make new friends. I have met my closest friends playing music. There is a huge community of like-minded people playing music in every part of the world.
+    For anyone looking to meet new people.[Playing the mandolin](www.udemy.com/course/beginner-mandolin-course-mandolin-mastery-from-the-beginning/) is a great way to make new friends. I have met my closest friends playing music. There is a huge community of like-minded people playing music in every part of the world.
 
     For the beginner - This is a great starting point - you will get the total basics broke down.
 
